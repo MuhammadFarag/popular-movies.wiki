@@ -21,3 +21,10 @@ dosen't make it possible to access resources.
 A dialogue may be displayed ot indicate that the key is not provided, or invalid, maybe has an input field where user
  may paste her or his key. Alternatively, it will process as usual, and in case of an unauthorized error from the
  server the behaviour above mentioned is performed.
+
+#### Note on untracking files
+In order to stop tracking a file on git, I have used the following command
+>git update-index --assume-unchanged <filename>
+
+In order to start track the file again
+>git update-index --no-assume-unchanged <filename>
