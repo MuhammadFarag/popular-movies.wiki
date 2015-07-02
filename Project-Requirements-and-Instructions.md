@@ -99,7 +99,7 @@ This is also explained explicitly in the API documentation for [/configuration.
 
 - In your request for a key, state that your usage will be foreducational/non-commercial use. You will also need to provide some personal information to complete the request. Once you submit your request, you should receive your key via email shortly after.
 
-- In order to request popular movies you will want to request data from the[/discover/movie endpoint.](http://www.google.com/url?q=http%3A%2F%2Fdocs.themoviedb.apiary.io%2F%23reference%2Fdiscover%2Fdiscovermovie&sa=D&sntz=1&usg=AFQjCNFC4qpIc8ltZVM7BuZkDA28tWiMyg) An API Key is required.
+- In order to request popular movies you will want to request testData from the[/discover/movie endpoint.](http://www.google.com/url?q=http%3A%2F%2Fdocs.themoviedb.apiary.io%2F%23reference%2Fdiscover%2Fdiscovermovie&sa=D&sntz=1&usg=AFQjCNFC4qpIc8ltZVM7BuZkDA28tWiMyg) An API Key is required.
 - Once you obtain your key, you append it to your HTTP request as a URL parameter like so:
 
 - http://api.themoviedb.org/3/discover/movie?sort_by=popularity.desc&api_key=[YOUR API KEY]
